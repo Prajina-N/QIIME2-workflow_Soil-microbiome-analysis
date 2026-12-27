@@ -24,12 +24,17 @@ Taxonomic classification
 
 ## Sequencing Workflows
 
-- Paired-end amplicon sequencing
-- Single-end amplicon sequencing
+This repository includes two sequencing workflows:
+
+- **Paired-end sequencing:** Complete workflow covering data import, primer removal, DADA2 denoising, phylogenetic tree construction, diversity analysis, and taxonomic classification.
+- **Single-end sequencing:** Includes separate scripts for data import, primer removal, and DADA2 denoising.
+
+Since downstream analyses are largely consistent between paired-end and single-end datasets, the single-end workflow reuses the downstream analysis scripts documented in the paired-end directory, beginning with phylogenetic tree construction.
 
 ## Platform
 
 - Illumina MiSeq i100
+- PacBio
 
 ## Tools
 
@@ -57,10 +62,15 @@ QIIME2-workflow_Soil-microbiome-analysis/
 │   ├── 06_core_diversity_metrics.sh
 │   └── 07_training_classifier.sh
 │
+├── single-end/
+│   ├── 01_import.sh
+│   ├── 02_primer_removal.sh
+│   └── 03_dada2.sh
+│
 ├── manifests/
-│   └── paired-end-manifest.txt
+│   ├── paired-end-manifest.txt
+│   └── single-end-manifest.txt
 │
 ├── README.md
 ├── environment.yml
 └── .gitignore
-
