@@ -1,4 +1,4 @@
-# Unzip the downloaded sequencing data
+# Unzip the downloaded sequencing data (if provided as .zip archive)
 unzip -q YourRawFile.zip
 
 # Import paired-end FASTQ sequences into QIIME 2
