@@ -42,3 +42,4 @@ qiime dada2 plot-base-transitions \
   --i-base-transition-stats single-end-base-transition-stats.qza \
   --o-visualization single-end-base-transition-stats.qzv
 
+## Follow 04_phylogeny_tree.sh from paired-end folder for downstream analysis.
